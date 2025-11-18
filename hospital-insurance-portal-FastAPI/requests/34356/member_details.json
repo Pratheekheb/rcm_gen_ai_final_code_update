@@ -1,0 +1,19 @@
+{
+    "patient": {
+        "firstName": "test",
+        "lastName": "",
+        "dob": "1991-11-17",
+        "memberId": "34356",
+        "insurancePlan": "test"
+    },
+    "clinical": {
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureName": "Total Knee Arthroplasty",
+        "procedureDate": "2025-11-17"
+    },
+    "provider": {
+        "npi": "1234567890",
+        "facilityName": "Sunrise Hospital"
+    }
+}

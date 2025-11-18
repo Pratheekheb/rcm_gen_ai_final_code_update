@@ -1,0 +1,11 @@
+{
+    "RequestId": "REQ_Moo1",
+    "memberId": "Moo1",
+    "documents": [
+        {
+            "documentType": "ClinicalNotes",
+            "fileName": "sample_loan_application.pdf",
+            "fileUrl": "https://hospital.com/uploads/REQ_Moo1/sample_loan_application.pdf"
+        }
+    ]
+}

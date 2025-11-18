@@ -1,0 +1,49 @@
+{
+    "patient": {
+        "firstName": "harry",
+        "lastName": "potter",
+        "dateOfBirth": "2025-11-02",
+        "gender": "m",
+        "contactNumber": "8987898878",
+        "emailId": "har@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "Moo1",
+        "policyNumber": "78990"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Peter Jones",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-05",
+        "typeOfService": "test",
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureInfo": {
+            "diagnosisCode": "M17.11",
+            "procedureCode": "27447"
+        }
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "test",
+            "heartRate": "test",
+            "temperature": "v",
+            "respiratoryRate": null,
+            "spo2": "test"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "test",
+                "description": "test",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "test",
+        "medicalHistory": null
+    }
+}

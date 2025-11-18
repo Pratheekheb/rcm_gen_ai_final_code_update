@@ -1,0 +1,19 @@
+{
+    "patient": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "dob": "1985-05-15",
+        "memberId": "HSN123456",
+        "insurancePlan": "Blue Cross"
+    },
+    "clinical": {
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureName": "Total Knee Arthroplasty",
+        "procedureDate": "2025-11-16"
+    },
+    "provider": {
+        "npi": "1234567890",
+        "facilityName": "Sunrise Hospital"
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "patient": {
+        "firstName": "test",
+        "lastName": "test",
+        "dateOfBirth": "test",
+        "gender": "test",
+        "contactNumber": "test",
+        "emailId": "test"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "test",
+        "policyNumber": "test"
+    },
+    "provider": {
+        "providerName": "test",
+        "facilityNPI": "test",
+        "renderingPhysician": "test",
+        "physicianNPI": "test"
+    },
+    "serviceDetails": {
+        "dateOfService": "test",
+        "placeOfService": "test",
+        "cptCode": "test",
+        "diagnosisCode": "test"
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "test",
+            "heartRate": 0,
+            "temperature": "test",
+            "respiratoryRate": 0,
+            "spo2": "test"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "test",
+                "description": "test",
+                "primary": true
+            }
+        ],
+        "clinicalNotes": "test",
+        "medicalHistory": {
+            "pastConditions": [
+                "test"
+            ],
+            "pastSurgeries": [
+                "test"
+            ],
+            "currentMedications": [
+                "test"
+            ]
+        }
+    }
+}

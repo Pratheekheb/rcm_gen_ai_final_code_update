@@ -1,0 +1,19 @@
+{
+    "patient": {
+        "firstName": "ritvik",
+        "lastName": "r",
+        "dob": "aug",
+        "memberId": "12346",
+        "insurancePlan": "dj"
+    },
+    "clinical": {
+        "diagnosisCode": "hhjk",
+        "procedureCode": "hjkl",
+        "procedureName": "ghjk",
+        "procedureDate": "khhg"
+    },
+    "provider": {
+        "npi": "khh",
+        "facilityName": "nbgh"
+    }
+}

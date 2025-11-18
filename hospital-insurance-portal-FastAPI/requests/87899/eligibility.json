@@ -1,0 +1,28 @@
+{
+    "patient": {
+        "firstName": "vineet",
+        "lastName": "hebbar",
+        "dateOfBirth": "2025-10-29",
+        "gender": "m",
+        "contactNumber": "6777678987",
+        "emailId": "vineeth@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "87899",
+        "policyNumber": "456789"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Emily White",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-07",
+        "placeOfService": "test",
+        "cptCode": "27447",
+        "diagnosisCode": "M17.11"
+    },
+    "clinical": null
+}

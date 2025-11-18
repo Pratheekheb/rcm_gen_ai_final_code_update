@@ -1,0 +1,81 @@
+.agent-workflow-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.workflow-header {
+  display: flex;
+  /* Align button to the right */
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.workflow-header button {
+    background: linear-gradient(90deg, #a485f8, #7f56d9);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.workflow-header button:hover:not(:disabled) {
+    box-shadow: 0 0 15px rgba(164, 133, 248, 0.5);
+}
+
+.workflow-header button:disabled {
+    background: #3a334a;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* --- Internal Tab Styles --- */
+.workflow-tabs {
+  margin-top: 10px;
+  border: 1px solid #3a334a;
+  border-radius: 8px;
+}
+
+.tab-headers {
+  display: flex;
+  gap: 10px;
+  background-color: #0d0b14;
+  padding: 5px 5px 0 5px;
+  border-bottom: 1px solid #3a334a;
+  border-radius: 8px 8px 0 0;
+}
+
+.tab-headers button {
+  padding: 10px 20px;
+  border: none;
+  background: transparent;
+  color: #a0aec0;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab-headers button.active {
+  color: #a485f8;
+  background-color: #1a1625;
+  border-bottom: 3px solid #a485f8;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab-headers button:disabled {
+  color: #555;
+  cursor: not-allowed;
+}
+
+.tab-content {
+  background-color: #1a1625;
+  border-radius: 0 0 8px 8px;
+  padding: 5px;
+  min-height: 200px;
+}

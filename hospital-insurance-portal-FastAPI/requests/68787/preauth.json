@@ -1,0 +1,11 @@
+{
+    "RequestId": "REQ_68787",
+    "memberId": "68787",
+    "documents": [
+        {
+            "documentType": "ClinicalNotes",
+            "fileName": "sample_loan_application.pdf",
+            "fileUrl": "https://hospital.com/uploads/REQ_68787/sample_loan_application.pdf"
+        }
+    ]
+}

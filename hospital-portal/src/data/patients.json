@@ -1,0 +1,53 @@
+[
+    {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Doe",
+        "name": "John Doe",
+        "dob": "1985-03-12",
+        "gender": "M",
+        "contactNumber": "+1-555-123-4567",
+        "emailId": "john.doe@example.com",
+        "insurance": {
+            "payerName": "Aetna PPO Gold",
+            "memberId": "AET123456789",
+            "policyNumber": "POL987654321"
+        },
+        "provider": {
+            "providerName": "CityCare Hospital",
+            "renderingPhysician": "Dr. Mark Wilson"
+        }
+    },
+    {
+        "id": 2,
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "name": "Jane Smith",
+        "dob": "1992-07-21",
+        "gender": "F",
+        "contactNumber": "+1-555-987-6543",
+        "emailId": "jane.smith@example.com",
+        "insurance": {
+            "payerName": "BlueCross Shield",
+            "memberId": "BCS987654321",
+            "policyNumber": "POL123456789"
+        },
+        "provider": {
+            "providerName": "CityCare Hospital",
+            "renderingPhysician": "Dr. Emily Carter"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Michael Brown",
+        "firstName": "Michael",
+        "lastName": "Brown",
+        "dob": "1978-11-02",
+        "gender": "M",
+        "contactNumber": "+1-555-555-5555",
+        "emailId": "michael.brown@example.com",
+        "provider": {
+            "renderingPhysician": "Dr. Mark Wilson"
+        }
+    }
+]

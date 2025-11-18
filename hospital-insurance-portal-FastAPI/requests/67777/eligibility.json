@@ -1,0 +1,28 @@
+{
+    "patient": {
+        "firstName": "manja",
+        "lastName": "k",
+        "dateOfBirth": "2025-10-31",
+        "gender": "m",
+        "contactNumber": "7899989898",
+        "emailId": "manja@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "67777",
+        "policyNumber": "78990"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. John Smith",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-10-27",
+        "placeOfService": "test",
+        "cptCode": "test",
+        "diagnosisCode": "test"
+    },
+    "clinical": null
+}

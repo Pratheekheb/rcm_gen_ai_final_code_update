@@ -1,0 +1,49 @@
+{
+    "patient": {
+        "firstName": "ritvik",
+        "lastName": "r",
+        "dateOfBirth": "2025-10-31",
+        "gender": "m",
+        "contactNumber": "7898988998",
+        "emailId": "ritvik@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "121211112",
+        "policyNumber": "78990"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Emily White",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-06",
+        "typeOfService": "test",
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureInfo": {
+            "diagnosisCode": "M17.11",
+            "procedureCode": "27447"
+        }
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "v",
+            "heartRate": "e",
+            "temperature": "e",
+            "respiratoryRate": null,
+            "spo2": "e"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "4r",
+                "description": "ds",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "eee",
+        "medicalHistory": null
+    }
+}

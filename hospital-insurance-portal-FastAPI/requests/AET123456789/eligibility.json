@@ -1,0 +1,28 @@
+{
+    "patient": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "dateOfBirth": "1985-03-12",
+        "gender": "M",
+        "contactNumber": "+1-555-123-4567",
+        "emailId": "john.doe@example.com"
+    },
+    "insurance": {
+        "payerName": "Aetna PPO Gold",
+        "memberId": "AET123456789",
+        "policyNumber": "POL987654321"
+    },
+    "provider": {
+        "providerName": "CityCare Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Mark Wilson",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-10",
+        "placeOfService": "test",
+        "cptCode": "27447",
+        "diagnosisCode": "test"
+    },
+    "clinical": null
+}

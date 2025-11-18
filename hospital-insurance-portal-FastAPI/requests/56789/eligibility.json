@@ -1,0 +1,45 @@
+{
+    "patient": {
+        "firstName": "ritvik",
+        "lastName": "r",
+        "dateOfBirth": "2025-11-10",
+        "gender": "m",
+        "contactNumber": "6789876788",
+        "emailId": "r@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "56789",
+        "policyNumber": "456789"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Jane Doe",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-06",
+        "placeOfService": null,
+        "cptCode": null,
+        "diagnosisCode": "test"
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "a",
+            "heartRate": 12,
+            "temperature": "high",
+            "respiratoryRate": null,
+            "spo2": "res"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "res",
+                "description": "test",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "test",
+        "medicalHistory": null
+    }
+}

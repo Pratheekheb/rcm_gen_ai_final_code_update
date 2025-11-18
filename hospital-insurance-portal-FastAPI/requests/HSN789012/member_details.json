@@ -1,0 +1,19 @@
+{
+    "patient": {
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "dob": "1992-08-22",
+        "memberId": "HSN789012",
+        "insurancePlan": "Aetna"
+    },
+    "clinical": {
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureName": "Total Knee Arthroplasty",
+        "procedureDate": "2025-11-16"
+    },
+    "provider": {
+        "npi": "1234567890",
+        "facilityName": "Sunrise Hospital"
+    }
+}

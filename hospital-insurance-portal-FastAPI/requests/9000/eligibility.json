@@ -1,0 +1,55 @@
+{
+    "patient": {
+        "firstName": "Naveen",
+        "lastName": "p",
+        "dateOfBirth": "dec",
+        "gender": "M",
+        "contactNumber": "6798478956",
+        "emailId": "naveen@gamil.com"
+    },
+    "insurance": {
+        "payerName": "Apollo",
+        "memberId": "9000",
+        "policyNumber": "989898"
+    },
+    "provider": {
+        "providerName": "Insurance",
+        "facilityNPI": "kdjej",
+        "renderingPhysician": "jhde",
+        "physicianNPI": "hriuh"
+    },
+    "serviceDetails": {
+        "dateOfService": "nov",
+        "placeOfService": "acsd",
+        "cptCode": "jeujhei",
+        "diagnosisCode": "yryhr"
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "O",
+            "heartRate": 0,
+            "temperature": "high",
+            "respiratoryRate": 0,
+            "spo2": "hfhhg"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "648764",
+                "description": "test",
+                "primary": true
+            }
+        ],
+        "clinicalNotes": "hgsh",
+        "medicalHistory": {
+            "pastConditions": [
+                "no"
+            ],
+            "pastSurgeries": [
+                "yes"
+            ],
+            "currentMedications": [
+                "no"
+            ]
+        }
+    }
+}

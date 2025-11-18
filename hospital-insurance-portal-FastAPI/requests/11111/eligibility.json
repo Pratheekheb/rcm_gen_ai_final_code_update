@@ -1,0 +1,49 @@
+{
+    "patient": {
+        "firstName": "testing",
+        "lastName": "ha",
+        "dateOfBirth": "2025-11-03",
+        "gender": "testing",
+        "contactNumber": "8989786878",
+        "emailId": "test@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "11111",
+        "policyNumber": "23445"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Jane Doe",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-06",
+        "typeOfService": "test",
+        "diagnosisCode": "M17.11",
+        "procedureCode": "",
+        "procedureInfo": {
+            "diagnosisCode": "M17.11",
+            "procedureCode": ""
+        }
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "a",
+            "heartRate": "a",
+            "temperature": "a",
+            "respiratoryRate": null,
+            "spo2": "a"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "34455",
+                "description": "test",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "werf",
+        "medicalHistory": null
+    }
+}

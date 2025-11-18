@@ -1,0 +1,49 @@
+{
+    "patient": {
+        "firstName": "r",
+        "lastName": "f",
+        "dateOfBirth": "2025-10-31",
+        "gender": "v",
+        "contactNumber": "6778",
+        "emailId": "r@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "454",
+        "policyNumber": "eew"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. Emily White",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-03",
+        "typeOfService": "test",
+        "diagnosisCode": "3eee",
+        "procedureCode": "5443",
+        "procedureInfo": {
+            "diagnosisCode": "3eee",
+            "procedureCode": "5443"
+        }
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "a",
+            "heartRate": "34",
+            "temperature": "we",
+            "respiratoryRate": null,
+            "spo2": "43"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "433",
+                "description": "eeds",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "twast",
+        "medicalHistory": null
+    }
+}

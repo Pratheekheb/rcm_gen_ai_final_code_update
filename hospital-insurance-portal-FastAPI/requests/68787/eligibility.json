@@ -1,0 +1,49 @@
+{
+    "patient": {
+        "firstName": "ritvik",
+        "lastName": "r",
+        "dateOfBirth": "2025-11-09",
+        "gender": "m",
+        "contactNumber": "8978888888",
+        "emailId": "ritvik@gmail.com"
+    },
+    "insurance": {
+        "payerName": "test",
+        "memberId": "68787",
+        "policyNumber": "456789"
+    },
+    "provider": {
+        "providerName": "Care Hospital",
+        "facilityNPI": null,
+        "renderingPhysician": "Dr. John Smith",
+        "physicianNPI": null
+    },
+    "serviceDetails": {
+        "dateOfService": "2025-11-05",
+        "typeOfService": "test",
+        "diagnosisCode": "M17.11",
+        "procedureCode": "27447",
+        "procedureInfo": {
+            "diagnosisCode": "M17.11",
+            "procedureCode": "27447"
+        }
+    },
+    "clinical": {
+        "vitals": {
+            "bloodPressure": "a",
+            "heartRate": "a",
+            "temperature": "a",
+            "respiratoryRate": null,
+            "spo2": "a"
+        },
+        "diagnosisList": [
+            {
+                "icdCode": "e455",
+                "description": "dfd",
+                "primary": null
+            }
+        ],
+        "clinicalNotes": "as",
+        "medicalHistory": null
+    }
+}

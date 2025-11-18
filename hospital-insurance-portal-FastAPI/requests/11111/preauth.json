@@ -1,0 +1,11 @@
+{
+    "RequestId": "REQ_11111",
+    "memberId": "11111",
+    "documents": [
+        {
+            "documentType": "ClinicalNotes",
+            "fileName": "sample_loan_application.pdf",
+            "fileUrl": "https://hospital.com/uploads/REQ_11111/sample_loan_application.pdf"
+        }
+    ]
+}

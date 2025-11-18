@@ -1,0 +1,15 @@
+{
+    "patient_name": "ritvik",
+    "member_id": "1234",
+    "insurer": "apolla",
+    "mobile_number": "9035270979",
+    "email_id": "ritvik@gmail.com",
+    "gender": "male",
+    "age": 25,
+    "blood_group": "O+",
+    "vitals": "abcd",
+    "medical_history": "defg",
+    "diagnosis": "no",
+    "prescription": "mental",
+    "lab_orders": "udhd"
+}
